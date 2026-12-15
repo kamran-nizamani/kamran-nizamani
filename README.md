@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Kamran Khan: Full-Stack Developer, AI/ML, Cloud Learner" width="100%" />
+<img src="assets/profile-reel.svg" alt="Kamran Khan: applied AI and full-stack development. The pixel artwork shows a profile, tech stack, and featured projects." width="100%" />
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=14B8A6)](https://kamrandev.me)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/kamran-khan22)
@@ -62,24 +62,6 @@ open_to:     [Internships, Freelance Work, Open Source, Mentorship]
 
 <sub>Click a card to open the repository. Dashboard is a private repository.</sub>
 
-<div align="center">
-
-<img alt="Contribution snake" src="https://raw.githubusercontent.com/kamran-nizamani/kamran-nizamani/output/github-contribution-grid-snake-dark-teal.svg" />
-
-</div>
-
-## 📡 Signal
-
-<div align="center">
-
-<img width="96%" src="profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" />
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=kamran-nizamani&theme=tokyo-night&hide_border=true&radius=12&bg_color=0D1117&color=8B949E&line=14B8A6&point=ffffff&area=true&area_color=14B8A6&custom_title=Contribution%20Signal" alt="Contribution activity" />
-
-<img src="assets/generated/langs.svg" alt="Top languages" width="49%" />
-
-</div>
-
 ## 🎓 Certifications
 
 <div align="center">
@@ -110,6 +92,32 @@ Open to **internships**, **freelance full-stack and AI work**, **open-source col
 ![Visitors](https://komarev.com/ghpvc/?username=kamran-nizamani&style=flat-square&color=14B8A6&label=visitors)
 
 ⭐ If something here caught your eye, a star goes a long way.
+
+</div>
+
+## Contributions
+
+<div align="center">
+
+<img alt="Contribution snake" src="https://raw.githubusercontent.com/kamran-nizamani/kamran-nizamani/output/github-contribution-grid-snake-dark-teal.svg" />
+
+</div>
+
+### Contribution graphs
+
+<div align="center">
+
+<img width="96%" src="profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" />
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=kamran-nizamani&theme=tokyo-night&hide_border=true&radius=12&bg_color=0D1117&color=8B949E&line=14B8A6&point=ffffff&area=true&area_color=14B8A6&custom_title=Contribution%20Signal" alt="Contribution activity" />
+
+<img src="assets/generated/langs.svg" alt="Top languages" width="49%" />
+
+</div>
+
+[See the GitHub contribution calendar](https://github.com/kamran-nizamani)
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,50:0F766E,100:0D1117&height=100&section=footer" alt="footer" />
 
