@@ -11,11 +11,15 @@ jobs:
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v4
       - uses: Platane/snk@v3
         with:
           github_user_name: kamran-nizamani
           outputs: |
             dist/github-contribution-grid-snake-dark-teal.svg?color_snake=%2314B8A6&color_dots=%230F172A,%230F766E,%2314B8A6,%232DD4BF,%2399F6E4
+            dist/github-contribution-grid-snake-dark-red.svg?color_snake=%23FF503E&color_dots=%231B1518,%23541A1F,%23932227,%23DB372F,%23FF8C7A
+      - name: Render static red contribution calendar
+        run: python3 .github/scripts/contribution_calendar.py dist/github-contribution-grid-snake-dark-red.svg dist/github-contribution-calendar-red.svg
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

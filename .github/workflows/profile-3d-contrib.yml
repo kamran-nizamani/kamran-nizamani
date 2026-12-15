@@ -16,6 +16,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: kamran-nizamani
+      - name: Apply red contribution palette
+        run: python3 .github/scripts/red_contrib.py profile-3d-contrib/profile-night-view.svg profile-3d-contrib/profile-red-view.svg
       - name: Commit generated SVGs
         run: |
           git config user.name github-actions

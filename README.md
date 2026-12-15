@@ -87,9 +87,9 @@ Open to **internships**, **freelance full-stack and AI work**, **open-source col
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamran-khan22)
 [![Email](https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kamrannizamani35@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Visit_Portfolio-14B8A6?style=for-the-badge&logo=vercel&logoColor=white)](https://kamrandev.me)
+[![Portfolio](https://img.shields.io/badge/Visit_Portfolio-F04738?style=for-the-badge&logo=vercel&logoColor=white)](https://kamrandev.me)
 
-![Visitors](https://komarev.com/ghpvc/?username=kamran-nizamani&style=flat-square&color=14B8A6&label=visitors)
+![Visitors](https://komarev.com/ghpvc/?username=kamran-nizamani&style=flat-square&color=F04738&label=visitors)
 
 ⭐ If something here caught your eye, a star goes a long way.
 
@@ -99,7 +99,7 @@ Open to **internships**, **freelance full-stack and AI work**, **open-source col
 
 <div align="center">
 
-<img alt="Contribution snake" src="https://raw.githubusercontent.com/kamran-nizamani/kamran-nizamani/output/github-contribution-grid-snake-dark-teal.svg" />
+<img alt="Contribution snake" src="https://raw.githubusercontent.com/kamran-nizamani/kamran-nizamani/output/github-contribution-grid-snake-dark-red.svg" />
 
 </div>
 
@@ -107,9 +107,9 @@ Open to **internships**, **freelance full-stack and AI work**, **open-source col
 
 <div align="center">
 
-<img width="96%" src="profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" />
+<img width="96%" src="profile-3d-contrib/profile-red-view.svg" alt="3D contribution graph" />
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=kamran-nizamani&theme=tokyo-night&hide_border=true&radius=12&bg_color=0D1117&color=8B949E&line=14B8A6&point=ffffff&area=true&area_color=14B8A6&custom_title=Contribution%20Signal" alt="Contribution activity" />
+<img width="96%" src="https://raw.githubusercontent.com/kamran-nizamani/kamran-nizamani/output/github-contribution-calendar-red.svg" alt="GitHub contribution calendar in red" />
 
 <img src="assets/generated/langs.svg" alt="Top languages" width="49%" />
 
@@ -119,6 +119,6 @@ Open to **internships**, **freelance full-stack and AI work**, **open-source col
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,50:0F766E,100:0D1117&height=100&section=footer" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F04738,50:8F2026,100:0D1117&height=100&section=footer" alt="footer" />
 
 </div>
