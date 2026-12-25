@@ -70,10 +70,11 @@ open_to:     [Internships, Freelance Work, Open Source, Mentorship]
 
 </div>
 
+[AI for Data Analysis (Google via Coursera)](https://coursera.org/verify/0D9RH1Z4ZCBU) — completed June 27, 2026.
+
 ## 🧭 Currently
 
 ```text
-+ Finishing AI for Data Analysis (Google Career Certificates)
 + Going deeper on Next.js, Supabase and TensorFlow
 + Contributing to open-source projects
 ! Preparing for AWS Cloud Practitioner
